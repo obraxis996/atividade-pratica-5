@@ -1,0 +1,14 @@
+.container {
+    max-width: 450px;
+    margin-top: 5rem;
+}
+
+h1 {
+    text-align: center;
+}
+
+.links {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+}

@@ -1,0 +1,25 @@
+.usuario {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.usuario img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.novo-post {
+    margin-bottom: 2rem;
+}
+
+textarea {
+    margin-bottom: 1rem;
+}
+
+footer {
+    margin-top: 1rem;
+    font-size: 1.1rem;
+}

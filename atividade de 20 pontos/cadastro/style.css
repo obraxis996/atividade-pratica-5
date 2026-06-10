@@ -1,0 +1,13 @@
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+main {
+    max-width: 600px;
+}
+
+h1 {
+    text-align: center;
+}
